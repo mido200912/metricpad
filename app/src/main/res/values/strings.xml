@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Launcher Alias Names (strictly neutral utility labels) -->
+    <string name="app_name">MetricPad</string>
+    <string name="app_name_metricpad">MetricPad</string>
+    <string name="app_name_unitlog">UnitLog</string>
+    <string name="app_name_timer">SimpleTimer</string>
+
+    <!-- Converter Categories -->
+    <string name="category_length">Length</string>
+    <string name="category_weight">Weight</string>
+    <string name="category_temperature">Temperature</string>
+    <string name="category_area">Area</string>
+    <string name="category_volume">Volume</string>
+    <string name="category_data">Data</string>
+    <string name="category_speed">Speed</string>
+    <string name="category_time">Time</string>
+
+    <!-- Converter UI -->
+    <string name="converter_from_label">From</string>
+    <string name="converter_to_label">To</string>
+    <string name="converter_swap_cd">Swap units</string>
+    <string name="converter_copy_cd">Copy converted value</string>
+    <string name="converter_copied_toast">Copied to clipboard</string>
+    <string name="converter_settings_cd">Preferences</string>
+    <string name="converter_recents_title">Recent</string>
+    <string name="converter_recents_empty">Tap = to pin a conversion here.</string>
+    <string name="converter_clear_recents">Clear</string>
+    <string name="converter_select_unit">Select unit</string>
+    <string name="converter_key_clear">AC</string>
+    <string name="converter_key_backspace_cd">Backspace</string>
+    <string name="converter_key_negate">±</string>
+    <string name="converter_key_save">=</string>
+
+    <!-- Converter Preferences -->
+    <string name="prefs_title">Preferences</string>
+    <string name="prefs_close_cd">Close</string>
+    <string name="prefs_theme_section">Appearance</string>
+    <string name="prefs_theme_dark">Dark</string>
+    <string name="prefs_theme_light">Light</string>
+    <string name="prefs_theme_system">System</string>
+    <string name="prefs_precision_section">Decimal Precision</string>
+    <string name="prefs_precision_auto">Auto</string>
+    <string name="prefs_precision_2">2 places</string>
+    <string name="prefs_precision_4">4 places</string>
+    <string name="prefs_precision_6">6 places</string>
+    <string name="prefs_history_section">History</string>
+    <string name="prefs_clear_history_action">Clear recent conversions</string>
+    <string name="prefs_about_section">About</string>
+    <string name="prefs_about_summary">Offline precision unit converter. All calculations run locally on your device.</string>
+    <string name="prefs_version_label">Version %1$s</string>
+
+    <!-- Discreet Code Input & Biometric Prompt (strictly neutral copy) -->
+    <string name="code_prompt_title">Enter code</string>
+    <string name="code_prompt_placeholder">Passphrase</string>
+    <string name="code_prompt_confirm">Continue</string>
+    <string name="biometric_prompt_title">Verify identity</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_done">Done</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_generic_failed">Operation failed.</string>
+
+    <!-- Local Space Setup -->
+    <string name="setup_title">Local Space Setup</string>
+    <string name="setup_back_cd">Back</string>
+    <string name="setup_no_recovery_warning">All files are encrypted locally on this device. There is no cloud backup or passphrase reset — forgetting your code permanently locks stored files.</string>
+    <string name="setup_mode_section">Entry Method</string>
+    <string name="setup_mode_keypad_pin">Converter keypad PIN</string>
+    <string name="setup_mode_keypad_pin_desc">Type digits on the converter keypad, then run the trigger gesture.</string>
+    <string name="setup_mode_passphrase">Passphrase prompt</string>
+    <string name="setup_mode_passphrase_desc">Run the trigger gesture to open a minimal input field for any passphrase.</string>
+    <string name="setup_pin_label">Numeric PIN (min 4 digits)</string>
+    <string name="setup_pin_confirm_label">Confirm PIN</string>
+    <string name="setup_passphrase_label">Passphrase (min 4 characters)</string>
+    <string name="setup_passphrase_confirm_label">Confirm passphrase</string>
+    <string name="setup_trigger_pair_section">Trigger Unit Pair</string>
+    <string name="setup_trigger_gesture_section">Trigger Gesture</string>
+    <string name="setup_gesture_long_press">Long-press result</string>
+    <string name="setup_gesture_triple_swap">Triple-tap swap</string>
+    <string name="setup_save_action">Create Local Space</string>
+    <string name="setup_creating">Deriving key…</string>
+    <string name="setup_err_too_short">Enter at least 4 characters.</string>
+    <string name="setup_err_digits_only">Converter keypad mode requires digits (0–9) only.</string>
+    <string name="setup_err_mismatch">Entries do not match.</string>
+    <string name="setup_err_same_units">Select two different units for the trigger pair.</string>
+
+    <!-- Vault Home & Filters -->
+    <string name="vault_filter_all">All</string>
+    <string name="vault_filter_photos">Photos</string>
+    <string name="vault_filter_videos">Videos</string>
+    <string name="vault_filter_audio">Audio</string>
+    <string name="vault_filter_documents">Documents</string>
+    <string name="vault_filter_favorites">Favorites</string>
+    <string name="vault_new_folder_chip">New folder</string>
+    <string name="vault_search_cd">Search</string>
+    <string name="vault_search_placeholder">Search files</string>
+    <string name="vault_grid_view_cd">Grid view</string>
+    <string name="vault_list_view_cd">List view</string>
+    <string name="vault_lock_cd">Lock</string>
+    <string name="vault_settings_cd">Settings</string>
+    <string name="vault_more_cd">More options</string>
+    <string name="vault_menu_manage_folders">Manage folders</string>
+    <string name="vault_menu_trigger_settings">Trigger rule</string>
+    <string name="vault_menu_secondary_space">Secondary space</string>
+    <string name="vault_fab_import_cd">Import</string>
+    <string name="vault_import_media">Import Photos &amp; Videos</string>
+    <string name="vault_import_files">Import Files</string>
+    <string name="vault_empty_title">Nothing stored here</string>
+    <string name="vault_empty_subtitle">Imported photos, videos, audio, and documents are encrypted locally in chunks.</string>
+    <string name="vault_empty_filtered">No items match this filter.</string>
+
+    <!-- Multi-select & Item Actions -->
+    <string name="vault_selected_count">%1$d selected</string>
+    <string name="vault_select_all_cd">Select all</string>
+    <string name="vault_favorite_action">Favorite</string>
+    <string name="vault_unfavorite_action">Unfavorite</string>
+    <string name="vault_move_action">Move</string>
+    <string name="vault_export_action">Export</string>
+    <string name="vault_delete_action">Delete</string>
+
+    <!-- Folders -->
+    <string name="folder_create_title">New folder</string>
+    <string name="folder_rename_title">Rename folder</string>
+    <string name="folder_name_placeholder">Folder name</string>
+    <string name="folder_manage_title">Folders</string>
+    <string name="folder_manage_empty">No custom folders yet.</string>
+    <string name="folder_delete_title">Remove folder?</string>
+    <string name="folder_delete_message">Files inside “%1$s” will stay in All and will not be deleted.</string>
+    <string name="folder_move_title">Move to folder</string>
+    <string name="folder_uncategorized">Uncategorized (All)</string>
+
+    <!-- Item Details Sheet -->
+    <string name="details_kind_label">Type</string>
+    <string name="details_mime_label">MIME</string>
+    <string name="details_size_label">Size</string>
+    <string name="details_dimensions_label">Dimensions</string>
+    <string name="details_duration_label">Duration</string>
+    <string name="details_sha256_label">SHA-256</string>
+    <string name="details_imported_label">Imported</string>
+    <string name="details_folder_label">Folder</string>
+
+    <!-- Permanent Delete -->
+    <string name="delete_confirm_title">Delete permanently?</string>
+    <string name="delete_confirm_message_single">This permanently removes 1 encrypted item from local storage. This cannot be undone.</string>
+    <string name="delete_confirm_message_plural">This permanently removes %1$d encrypted items from local storage. This cannot be undone.</string>
+    <string name="delete_done_toast">Deleted permanently</string>
+
+    <!-- Import Progress & Summary -->
+    <string name="import_progress_title">Importing %1$d of %2$d</string>
+    <string name="import_phase_encrypting">Encrypting…</string>
+    <string name="import_phase_verifying">Verifying…</string>
+    <string name="import_phase_saving">Saving…</string>
+    <string name="import_summary_title">Import complete</string>
+    <string name="import_summary_cancelled_title">Import cancelled</string>
+    <string name="import_summary_counts">Imported %1$d · Failed %2$d</string>
+    <string name="import_summary_errors_toggle">Failure details</string>
+    <string name="import_delete_originals_prompt">Originals verified with SHA-256. Keep or remove source copies?</string>
+    <string name="import_keep_originals">Keep originals</string>
+    <string name="import_delete_originals">Delete originals</string>
+    <string name="import_originals_deleted_all">Originals removed</string>
+    <string name="import_originals_partial">Imported safely; %1$d original(s) could not be removed automatically.</string>
+
+    <!-- Export -->
+    <string name="export_in_progress">Exporting %1$d of %2$d…</string>
+    <string name="export_single_success">Exported safely</string>
+    <string name="export_single_failed">Export failed</string>
+    <string name="export_batch_result">Exported %1$d · Failed %2$d</string>
+
+    <!-- Secondary Space Setup (visible only in Primary space) -->
+    <string name="secondary_title">Secondary Space</string>
+    <string name="secondary_description">Create an independent secondary code backed by its own encryption key and manifest. It shares the same storage layout and interface.</string>
+    <string name="secondary_already_configured">A secondary space is configured on this device.</string>
+    <string name="secondary_err_duplicate">Code must be different from your existing code.</string>
+    <string name="secondary_created_toast">Secondary space created</string>
+    <string name="trigger_settings_title">Trigger Rule</string>
+    <string name="trigger_settings_saved">Trigger rule updated</string>
+
+    <!-- Vault Shell Tabs -->
+    <string name="vault_tab_files">Files</string>
+    <string name="vault_tab_notes">Notes</string>
+
+    <!-- Media & Document Viewers -->
+    <string name="viewer_info_cd">Details</string>
+    <string name="viewer_play_cd">Play</string>
+    <string name="viewer_pause_cd">Pause</string>
+    <string name="viewer_rewind_cd">Rewind 10 seconds</string>
+    <string name="viewer_forward_cd">Forward 10 seconds</string>
+    <string name="viewer_previous_cd">Previous</string>
+    <string name="viewer_next_cd">Next</string>
+    <string name="viewer_mute_cd">Mute</string>
+    <string name="viewer_unmute_cd">Unmute</string>
+    <string name="viewer_fullscreen_cd">Toggle landscape</string>
+    <string name="viewer_load_failed">Unable to decode this file.</string>
+    <string name="viewer_playback_error">Playback could not start for this file format.</string>
+    <string name="viewer_audio_privacy_caption">Private playback pauses when you leave the app.</string>
+    <string name="viewer_text_too_large_title">File too large for in-app preview</string>
+    <string name="viewer_text_too_large_body">Files larger than 5 MB are not loaded into text memory. Export via SAF to open externally.</string>
+    <string name="viewer_text_search_placeholder">Find in document</string>
+    <string name="viewer_text_matches">%1$d matches</string>
+    <string name="viewer_font_mono">Mono</string>
+    <string name="viewer_font_sans">Sans</string>
+    <string name="viewer_font_smaller">A-</string>
+    <string name="viewer_font_larger">A+</string>
+    <string name="viewer_pdf_page_counter">Page %1$d / %2$d</string>
+    <string name="viewer_pdf_load_failed">Unable to render this PDF.</string>
+    <string name="viewer_unsupported_title">Preview unavailable</string>
+    <string name="viewer_unsupported_body">This binary file is kept encrypted locally. Export via SAF if you want to open it in another app.</string>
+    <string name="viewer_export_saf">Export via SAF</string>
+
+    <!-- Encrypted Notes -->
+    <string name="notes_title">Notes</string>
+    <string name="notes_search_placeholder">Search notes</string>
+    <string name="notes_pinned_section">Pinned</string>
+    <string name="notes_other_section">Notes</string>
+    <string name="notes_empty_title">No notes yet</string>
+    <string name="notes_empty_subtitle">Notes and checklists are encrypted with your active space key.</string>
+    <string name="notes_empty_search">No matching notes.</string>
+    <string name="notes_untitled">Untitled</string>
+    <string name="notes_new_text">New text note</string>
+    <string name="notes_new_checklist">New checklist</string>
+    <string name="notes_checklist_progress">%1$d / %2$d done</string>
+    <string name="notes_pin_action">Pin</string>
+    <string name="notes_unpin_action">Unpin</string>
+    <string name="notes_editor_title_placeholder">Title</string>
+    <string name="notes_editor_body_placeholder">Write privately…</string>
+    <string name="notes_checklist_item_placeholder">List item</string>
+    <string name="notes_checklist_add">Add item</string>
+    <string name="notes_convert_to_checklist">Switch to checklist</string>
+    <string name="notes_convert_to_text">Switch to text</string>
+    <string name="notes_delete_confirm_title">Delete note?</string>
+    <string name="notes_delete_confirm_single">This permanently removes 1 encrypted note.</string>
+    <string name="notes_delete_confirm_plural">This permanently removes %1$d encrypted notes.</string>
+    <string name="notes_saved_indicator">Saved</string>
+    <string name="notes_move_up_cd">Move up</string>
+    <string name="notes_move_down_cd">Move down</string>
+    <string name="notes_remove_item_cd">Remove item</string>
+
+    <!-- Stage 4: Vault Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_security">Security</string>
+    <string name="settings_section_disguise">Disguise &amp; Stealth</string>
+    <string name="settings_section_backup">Backup &amp; Storage</string>
+    <string name="settings_section_preferences">Preferences</string>
+
+    <string name="settings_change_passphrase">Change passphrase</string>
+    <string name="settings_change_passphrase_desc">Re-wraps encryption key instantly without re-encrypting files.</string>
+    <string name="settings_auto_lock_title">Auto-lock timeout</string>
+    <string name="settings_timeout_immediate">Immediate on background</string>
+    <string name="settings_timeout_30s">30 seconds</string>
+    <string name="settings_timeout_1m">1 minute</string>
+    <string name="settings_timeout_5m">5 minutes</string>
+    <string name="settings_secure_screen_title">Screen capture protection</string>
+    <string name="settings_secure_screen_desc">Blocks screenshots and blanks Recents preview while unlocked.</string>
+    <string name="settings_panic_shake_title">Shake to lock</string>
+    <string name="settings_panic_shake_desc">Locks immediately on a firm double-shake while unlocked.</string>
+    <string name="settings_panic_flip_title">Flip face-down to lock</string>
+    <string name="settings_panic_flip_desc">Locks immediately when placed face-down while unlocked.</string>
+    <string name="settings_biometric_title">Biometric unlock</string>
+    <string name="settings_biometric_desc">Run your trigger gesture with an empty converter field to verify with biometrics.</string>
+    <string name="settings_biometric_enabled_toast">Biometric unlock enabled</string>
+    <string name="settings_biometric_disabled_toast">Biometric unlock disabled</string>
+    <string name="settings_biometric_failed_toast">Biometric setup cancelled or unavailable</string>
+
+    <string name="settings_trigger_title">Stealth trigger rule</string>
+    <string name="settings_icon_title">Launcher icon</string>
+    <string name="settings_secondary_title">Secondary space</string>
+    <string name="settings_secondary_desc_configured">Active · rotate code or wipe secondary space.</string>
+    <string name="settings_secondary_desc_unconfigured">Not configured · set up an isolated secondary space.</string>
+
+    <string name="settings_backup_restore_title">Encrypted backup &amp; restore</string>
+    <string name="settings_backup_restore_desc">Export or restore this space as an offline .mpbak archive.</string>
+    <string name="settings_storage_summary_title">Active space storage</string>
+    <string name="settings_storage_summary_value">%1$d files · %2$d notes · %3$s</string>
+
+    <string name="settings_converter_theme_title">Converter theme</string>
+    <string name="settings_language_title">App language</string>
+    <string name="settings_language_system">System default</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+
+    <!-- Passphrase Rotation Sheet -->
+    <string name="rotate_title">Change passphrase</string>
+    <string name="rotate_current_label">Current code</string>
+    <string name="rotate_new_label">New code</string>
+    <string name="rotate_confirm_label">Confirm new code</string>
+    <string name="rotate_action">Update passphrase</string>
+    <string name="rotate_working">Updating key…</string>
+    <string name="rotate_err_wrong_current">Current code is incorrect.</string>
+    <string name="rotate_err_same_as_current">New code must be different from current code.</string>
+    <string name="rotate_success_toast">Passphrase updated</string>
+
+    <!-- Decoy Management Sheet -->
+    <string name="decoy_manage_title">Secondary space</string>
+    <string name="decoy_rotate_section">Change secondary code</string>
+    <string name="decoy_current_label">Current secondary code</string>
+    <string name="decoy_new_label">New secondary code</string>
+    <string name="decoy_confirm_label">Confirm new secondary code</string>
+    <string name="decoy_rotate_action">Update secondary code</string>
+    <string name="decoy_rotate_success">Secondary code updated</string>
+    <string name="decoy_wipe_section">Wipe secondary space</string>
+    <string name="decoy_wipe_desc">Removes the secondary space and its index permanently. Enter its current code if known to also reclaim encrypted file storage immediately.</string>
+    <string name="decoy_wipe_optional_code">Secondary code (optional)</string>
+    <string name="decoy_wipe_action">Wipe secondary space</string>
+    <string name="decoy_wipe_confirm_title">Wipe secondary space?</string>
+    <string name="decoy_wipe_confirm_body">All secondary folders, files, and notes will become permanently unrecoverable.</string>
+    <string name="decoy_wipe_done">Secondary space wiped</string>
+
+    <!-- Launcher Icon Switcher -->
+    <string name="icon_switcher_title">Launcher icon</string>
+    <string name="icon_switcher_subtitle">At least one launcher icon always remains active.</string>
+    <string name="icon_switcher_active_badge">Active</string>
+    <string name="icon_switcher_confirm_title">Switch launcher icon?</string>
+    <string name="icon_switcher_confirm_body">Your launcher may briefly close MetricPad and take a few seconds to refresh the home screen icon and label.</string>
+    <string name="icon_switcher_done">Launcher icon updated</string>
+
+    <!-- Encrypted Backup & Restore Screen -->
+    <string name="backup_screen_title">Encrypted Backup</string>
+    <string name="backup_tab_export">Export</string>
+    <string name="backup_tab_restore">Restore</string>
+    <string name="backup_scope_section">Backup scope</string>
+    <string name="backup_scope_full">Full active space</string>
+    <string name="backup_scope_selected">Selected folders &amp; notes</string>
+    <string name="backup_include_uncategorized">Include uncategorized files</string>
+    <string name="backup_include_notes">Include encrypted notes</string>
+    <string name="backup_passphrase_section">Backup passphrase</string>
+    <string name="backup_passphrase_note">Choose a dedicated passphrase (min 6 characters). You will need this exact passphrase to restore the .mpbak archive.</string>
+    <string name="backup_passphrase_label">Backup passphrase</string>
+    <string name="backup_passphrase_confirm_label">Confirm backup passphrase</string>
+    <string name="backup_strength_label">Strength: %1$s</string>
+    <string name="backup_strength_weak">Weak</string>
+    <string name="backup_strength_fair">Fair</string>
+    <string name="backup_strength_strong">Strong</string>
+    <string name="backup_err_min_6">Enter at least 6 characters.</string>
+    <string name="backup_export_action">Export .mpbak Archive</string>
+    <string name="backup_exporting_title">Exporting backup…</string>
+    <string name="backup_exporting_item">Exporting item %1$d of %2$d</string>
+    <string name="backup_export_success">Exported %1$d files, %2$d folders, and %3$d notes.</string>
+    <string name="backup_export_failed">Backup export failed: %1$s</string>
+
+    <string name="restore_file_section">Archive file (.mpbak)</string>
+    <string name="restore_choose_file">Choose .mpbak file</string>
+    <string name="restore_file_selected">Archive selected</string>
+    <string name="restore_duplicate_section">Duplicate handling</string>
+    <string name="restore_policy_skip">Skip duplicates</string>
+    <string name="restore_policy_copies">Import as copies</string>
+    <string name="restore_action">Restore into active space</string>
+    <string name="restore_running_title">Restoring backup…</string>
+    <string name="restore_running_item">Restoring item %1$d of %2$d</string>
+    <string name="restore_summary_text">Restored %1$d files, %2$d folders, %3$d notes · Skipped %4$d files, %5$d notes</string>
+    <string name="restore_err_wrong_passphrase">Incorrect backup passphrase or corrupted archive.</string>
+    <string name="restore_err_invalid_format">Invalid or truncated .mpbak archive.</string>
+    <string name="restore_err_generic">Restore failed: %1$s</string>
+</resources>

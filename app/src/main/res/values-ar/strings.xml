@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & Launcher Alias Names (strictly neutral Arabic utility labels) -->
+    <string name="app_name">محول الوحدات</string>
+    <string name="app_name_metricpad">محول الوحدات</string>
+    <string name="app_name_unitlog">سجل القياس</string>
+    <string name="app_name_timer">مؤقت بسيط</string>
+
+    <!-- Converter Categories -->
+    <string name="category_length">الطول</string>
+    <string name="category_weight">الوزن</string>
+    <string name="category_temperature">الحرارة</string>
+    <string name="category_area">المساحة</string>
+    <string name="category_volume">الحجم</string>
+    <string name="category_data">البيانات</string>
+    <string name="category_speed">السرعة</string>
+    <string name="category_time">الوقت</string>
+
+    <!-- Converter UI -->
+    <string name="converter_from_label">من</string>
+    <string name="converter_to_label">إلى</string>
+    <string name="converter_swap_cd">تبديل الوحدات</string>
+    <string name="converter_copy_cd">نسخ القيمة المحوَّلة</string>
+    <string name="converter_copied_toast">تم النسخ إلى الحافظة</string>
+    <string name="converter_settings_cd">التفضيلات</string>
+    <string name="converter_recents_title">التحويلات الأخيرة</string>
+    <string name="converter_recents_empty">اضغط = لحفظ التحويل هنا.</string>
+    <string name="converter_clear_recents">مسح</string>
+    <string name="converter_select_unit">اختر الوحدة</string>
+    <string name="converter_key_clear">مسح</string>
+    <string name="converter_key_backspace_cd">حذف رقم</string>
+    <string name="converter_key_negate">±</string>
+    <string name="converter_key_save">=</string>
+
+    <!-- Converter Preferences -->
+    <string name="prefs_title">التفضيلات</string>
+    <string name="prefs_close_cd">إغلاق</string>
+    <string name="prefs_theme_section">المظهر</string>
+    <string name="prefs_theme_dark">داكن</string>
+    <string name="prefs_theme_light">فاتح</string>
+    <string name="prefs_theme_system">النظام</string>
+    <string name="prefs_precision_section">الدقة العشرية</string>
+    <string name="prefs_precision_auto">تلقائي</string>
+    <string name="prefs_precision_2">خانتان</string>
+    <string name="prefs_precision_4">4 خانات</string>
+    <string name="prefs_precision_6">6 خانات</string>
+    <string name="prefs_history_section">السجل</string>
+    <string name="prefs_clear_history_action">مسح التحويلات الأخيرة</string>
+    <string name="prefs_about_section">حول التطبيق</string>
+    <string name="prefs_about_summary">محوِّل وحدات دقيق يعمل دون اتصال. تُجرى جميع الحسابات محلياً على جهازك.</string>
+    <string name="prefs_version_label">الإصدار %1$s</string>
+
+    <!-- Discreet Code Input & Biometric Prompt (strictly neutral copy) -->
+    <string name="code_prompt_title">أدخل الرمز</string>
+    <string name="code_prompt_placeholder">عبارة المرور</string>
+    <string name="code_prompt_confirm">متابعة</string>
+    <string name="biometric_prompt_title">تأكيد الهوية</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_done">تم</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_generic_failed">تعذّر إتمام العملية.</string>
+
+    <!-- Local Space Setup -->
+    <string name="setup_title">إعداد المساحة المحلية</string>
+    <string name="setup_back_cd">رجوع</string>
+    <string name="setup_no_recovery_warning">يتم تشفير جميع الملفات محلياً على هذا الجهاز. لا يوجد نسخ احتياطي سحابي أو استعادة لرمز الدخول — فقدان الرمز يغلق الملفات نهائياً.</string>
+    <string name="setup_mode_section">طريقة الإدخال</string>
+    <string name="setup_mode_keypad_pin">رمز رقمي عبر لوحة المحوِّل</string>
+    <string name="setup_mode_keypad_pin_desc">اكتب الأرقام على لوحة المحوِّل ثم نفّذ إيماءة التفعيل.</string>
+    <string name="setup_mode_passphrase">نافذة عبارة المرور</string>
+    <string name="setup_mode_passphrase_desc">نفّذ إيماءة التفعيل لفتح حقل مبسّط لإدخال أي عبارة مرور.</string>
+    <string name="setup_pin_label">رمز رقمي (4 أرقام على الأقل)</string>
+    <string name="setup_pin_confirm_label">تأكيد الرمز الرقمي</string>
+    <string name="setup_passphrase_label">عبارة المرور (4 أحرف على الأقل)</string>
+    <string name="setup_passphrase_confirm_label">تأكيد عبارة المرور</string>
+    <string name="setup_trigger_pair_section">زوج وحدات التفعيل</string>
+    <string name="setup_trigger_gesture_section">إيماءة التفعيل</string>
+    <string name="setup_gesture_long_press">ضغط مطوّل على النتيجة</string>
+    <string name="setup_gesture_triple_swap">3 نقرات على التبديل</string>
+    <string name="setup_save_action">إنشاء المساحة المحلية</string>
+    <string name="setup_creating">جارٍ اشتقاق المفتاح…</string>
+    <string name="setup_err_too_short">أدخل 4 أحرف على الأقل.</string>
+    <string name="setup_err_digits_only">وضع لوحة المحوِّل يقبل الأرقام (0–9) فقط.</string>
+    <string name="setup_err_mismatch">المدخلات غير متطابقة.</string>
+    <string name="setup_err_same_units">اختر وحدتين مختلفتين لزوج التفعيل.</string>
+
+    <!-- Vault Home & Filters -->
+    <string name="vault_filter_all">الكل</string>
+    <string name="vault_filter_photos">الصور</string>
+    <string name="vault_filter_videos">الفيديو</string>
+    <string name="vault_filter_audio">الصوت</string>
+    <string name="vault_filter_documents">المستندات</string>
+    <string name="vault_filter_favorites">المفضلة</string>
+    <string name="vault_new_folder_chip">مجلد جديد</string>
+    <string name="vault_search_cd">بحث</string>
+    <string name="vault_search_placeholder">البحث في الملفات</string>
+    <string name="vault_grid_view_cd">عرض شبكي</string>
+    <string name="vault_list_view_cd">عرض قائمة</string>
+    <string name="vault_lock_cd">قفل</string>
+    <string name="vault_settings_cd">الإعدادات</string>
+    <string name="vault_more_cd">خيارات إضافية</string>
+    <string name="vault_menu_manage_folders">إدارة المجلدات</string>
+    <string name="vault_menu_trigger_settings">قاعدة التفعيل</string>
+    <string name="vault_menu_secondary_space">المساحة الثانوية</string>
+    <string name="vault_fab_import_cd">استيراد</string>
+    <string name="vault_import_media">استيراد صور وفيديو</string>
+    <string name="vault_import_files">استيراد ملفات</string>
+    <string name="vault_empty_title">لا توجد ملفات محفوظة</string>
+    <string name="vault_empty_subtitle">تُشفَّر الصور والفيديوهات والصوتيات والمستندات المستوردة محلياً على دفعات.</string>
+    <string name="vault_empty_filtered">لا توجد عناصر تطابق هذا التصنيف.</string>
+
+    <!-- Multi-select & Item Actions -->
+    <string name="vault_selected_count">تم تحديد %1$d</string>
+    <string name="vault_select_all_cd">تحديد الكل</string>
+    <string name="vault_favorite_action">تفضيل</string>
+    <string name="vault_unfavorite_action">إزالة التفضيل</string>
+    <string name="vault_move_action">نقل</string>
+    <string name="vault_export_action">تصدير</string>
+    <string name="vault_delete_action">حذف</string>
+
+    <!-- Folders -->
+    <string name="folder_create_title">مجلد جديد</string>
+    <string name="folder_rename_title">إعادة تسمية المجلد</string>
+    <string name="folder_name_placeholder">اسم المجلد</string>
+    <string name="folder_manage_title">المجلدات</string>
+    <string name="folder_manage_empty">لا توجد مجلدات مخصصة بعد.</string>
+    <string name="folder_delete_title">إزالة المجلد؟</string>
+    <string name="folder_delete_message">ستبقى الملفات داخل «%1$s» في «الكل» ولن يتم حذفها.</string>
+    <string name="folder_move_title">نقل إلى مجلد</string>
+    <string name="folder_uncategorized">غير مصنّف (الكل)</string>
+
+    <!-- Item Details Sheet -->
+    <string name="details_kind_label">النوع</string>
+    <string name="details_mime_label">صيغة MIME</string>
+    <string name="details_size_label">الحجم</string>
+    <string name="details_dimensions_label">الأبعاد</string>
+    <string name="details_duration_label">المدة</string>
+    <string name="details_sha256_label">بصمة SHA-256</string>
+    <string name="details_imported_label">تاريخ الاستيراد</string>
+    <string name="details_folder_label">المجلد</string>
+
+    <!-- Permanent Delete -->
+    <string name="delete_confirm_title">حذف نهائي؟</string>
+    <string name="delete_confirm_message_single">سيؤدي هذا إلى إزالة عنصر مشفّر واحد نهائياً من التخزين المحلي. لا يمكن التراجع.</string>
+    <string name="delete_confirm_message_plural">سيؤدي هذا إلى إزالة %1$d عناصر مشفّرة نهائياً من التخزين المحلي. لا يمكن التراجع.</string>
+    <string name="delete_done_toast">تم الحذف نهائياً</string>
+
+    <!-- Import Progress & Summary -->
+    <string name="import_progress_title">جارٍ استيراد %1$d من %2$d</string>
+    <string name="import_phase_encrypting">جارٍ التشفير…</string>
+    <string name="import_phase_verifying">جارٍ التحقق…</string>
+    <string name="import_phase_saving">جارٍ الحفظ…</string>
+    <string name="import_summary_title">اكتمل الاستيراد</string>
+    <string name="import_summary_cancelled_title">تم إلغاء الاستيراد</string>
+    <string name="import_summary_counts">تم استيراد %1$d · فشل %2$d</string>
+    <string name="import_summary_errors_toggle">تفاصيل الأخطاء</string>
+    <string name="import_delete_originals_prompt">تم التحقق من السلامة عبر SHA-256. هل تريد الاحتفاظ بالنسخ الأصلية أم حذفها؟</string>
+    <string name="import_keep_originals">الاحتفاظ بالأصل</string>
+    <string name="import_delete_originals">حذف الأصل</string>
+    <string name="import_originals_deleted_all">تمت إزالة النسخ الأصلية</string>
+    <string name="import_originals_partial">تم الاستيراد بأمان؛ تعذّرت إزالة %1$d ملف(ملفات) أصلية تلقائياً.</string>
+
+    <!-- Export -->
+    <string name="export_in_progress">جارٍ التصدير %1$d من %2$d…</string>
+    <string name="export_single_success">تم التصدير بأمان</string>
+    <string name="export_single_failed">فشل التصدير</string>
+    <string name="export_batch_result">تم تصدير %1$d · فشل %2$d</string>
+
+    <!-- Secondary Space Setup (visible only in Primary space) -->
+    <string name="secondary_title">المساحة الثانوية</string>
+    <string name="secondary_description">أنشئ رمزاً ثانوياً مستقلاً بمفتاح تشفير وفهرس خاصين به، وبنفس بنية التخزين والواجهة.</string>
+    <string name="secondary_already_configured">توجد مساحة ثانوية مُعدّة على هذا الجهاز.</string>
+    <string name="secondary_err_duplicate">يجب أن يختلف الرمز عن الرمز الحالي.</string>
+    <string name="secondary_created_toast">تم إنشاء المساحة الثانوية</string>
+    <string name="trigger_settings_title">قاعدة التفعيل</string>
+    <string name="trigger_settings_saved">تم تحديث قاعدة التفعيل</string>
+
+    <!-- Vault Shell Tabs -->
+    <string name="vault_tab_files">الملفات</string>
+    <string name="vault_tab_notes">الملاحظات</string>
+
+    <!-- Media & Document Viewers -->
+    <string name="viewer_info_cd">التفاصيل</string>
+    <string name="viewer_play_cd">تشغيل</string>
+    <string name="viewer_pause_cd">إيقاف مؤقت</string>
+    <string name="viewer_rewind_cd">ترجيع 10 ثوانٍ</string>
+    <string name="viewer_forward_cd">تقديم 10 ثوانٍ</string>
+    <string name="viewer_previous_cd">السابق</string>
+    <string name="viewer_next_cd">التالي</string>
+    <string name="viewer_mute_cd">كتم الصوت</string>
+    <string name="viewer_unmute_cd">إلغاء الكتم</string>
+    <string name="viewer_fullscreen_cd">تبديل الوضع الأفقي</string>
+    <string name="viewer_load_failed">تعذّر فك ترميز هذا الملف.</string>
+    <string name="viewer_playback_error">تعذّر تشغيل هذا التنسيق.</string>
+    <string name="viewer_audio_privacy_caption">يتوقف التشغيل الخاص فور مغادرة التطبيق.</string>
+    <string name="viewer_text_too_large_title">الملف أكبر من حد المعاينة الداخلية</string>
+    <string name="viewer_text_too_large_body">لا تُحمَّل الملفات التي تتجاوز 5 ميجابايت في ذاكرة النص. صدّرها عبر SAF لفتحها خارجياً.</string>
+    <string name="viewer_text_search_placeholder">بحث داخل المستند</string>
+    <string name="viewer_text_matches">%1$d نتيجة</string>
+    <string name="viewer_font_mono">ثابت</string>
+    <string name="viewer_font_sans">عادي</string>
+    <string name="viewer_font_smaller">أ-</string>
+    <string name="viewer_font_larger">أ+</string>
+    <string name="viewer_pdf_page_counter">صفحة %1$d / %2$d</string>
+    <string name="viewer_pdf_load_failed">تعذّر عرض ملف PDF هذا.</string>
+    <string name="viewer_unsupported_title">المعاينة غير متاحة</string>
+    <string name="viewer_unsupported_body">يبقى هذا الملف مشفّراً محلياً. صدّره عبر SAF إذا أردت فتحه في تطبيق آخر.</string>
+    <string name="viewer_export_saf">تصدير عبر SAF</string>
+
+    <!-- Encrypted Notes -->
+    <string name="notes_title">الملاحظات</string>
+    <string name="notes_search_placeholder">البحث في الملاحظات</string>
+    <string name="notes_pinned_section">مثبّتة</string>
+    <string name="notes_other_section">الملاحظات</string>
+    <string name="notes_empty_title">لا توجد ملاحظات بعد</string>
+    <string name="notes_empty_subtitle">تُشفَّر الملاحظات وقوائم المهام بمفتاح المساحة النشطة.</string>
+    <string name="notes_empty_search">لا توجد ملاحظات مطابقة.</string>
+    <string name="notes_untitled">بدون عنوان</string>
+    <string name="notes_new_text">ملاحظة نصية جديدة</string>
+    <string name="notes_new_checklist">قائمة مهام جديدة</string>
+    <string name="notes_checklist_progress">اكتمل %1$d / %2$d</string>
+    <string name="notes_pin_action">تثبيت</string>
+    <string name="notes_unpin_action">إلغاء التثبيت</string>
+    <string name="notes_editor_title_placeholder">العنوان</string>
+    <string name="notes_editor_body_placeholder">اكتب بخصوصية…</string>
+    <string name="notes_checklist_item_placeholder">عنصر في القائمة</string>
+    <string name="notes_checklist_add">إضافة عنصر</string>
+    <string name="notes_convert_to_checklist">تحويل إلى قائمة مهام</string>
+    <string name="notes_convert_to_text">تحويل إلى نص</string>
+    <string name="notes_delete_confirm_title">حذف الملاحظة؟</string>
+    <string name="notes_delete_confirm_single">سيؤدي هذا إلى إزالة ملاحظة مشفّرة واحدة نهائياً.</string>
+    <string name="notes_delete_confirm_plural">سيؤدي هذا إلى إزالة %1$d ملاحظات مشفّرة نهائياً.</string>
+    <string name="notes_saved_indicator">تم الحفظ</string>
+    <string name="notes_move_up_cd">نقل لأعلى</string>
+    <string name="notes_move_down_cd">نقل لأسفل</string>
+    <string name="notes_remove_item_cd">حذف العنصر</string>
+
+    <!-- Stage 4: Vault Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_security">الأمان</string>
+    <string name="settings_section_disguise">التمويه والإخفاء</string>
+    <string name="settings_section_backup">النسخ الاحتياطي والتخزين</string>
+    <string name="settings_section_preferences">التفضيلات</string>
+
+    <string name="settings_change_passphrase">تغيير رمز الدخول</string>
+    <string name="settings_change_passphrase_desc">يعيد تغليف مفتاح التشفير فوراً دون إعادة تشفير الملفات.</string>
+    <string name="settings_auto_lock_title">مهلة القفل التلقائي</string>
+    <string name="settings_timeout_immediate">فوري عند الانتقال للخلفية</string>
+    <string name="settings_timeout_30s">30 ثانية</string>
+    <string name="settings_timeout_1m">دقيقة واحدة</string>
+    <string name="settings_timeout_5m">5 دقائق</string>
+    <string name="settings_secure_screen_title">منع التقاط الشاشة</string>
+    <string name="settings_secure_screen_desc">يمنع لقطات الشاشة ويخفي المعاينة في التطبيقات الأخيرة أثناء الفتح.</string>
+    <string name="settings_panic_shake_title">الهزّ للقفل الفوري</string>
+    <string name="settings_panic_shake_desc">يقفل فوراً عند هزّ الهاتف مرتين بحزم أثناء الفتح.</string>
+    <string name="settings_panic_flip_title">قلب الهاتف للقفل الفوري</string>
+    <string name="settings_panic_flip_desc">يقفل فوراً عند وضع الهاتف مقلوباً على وجهه أثناء الفتح.</string>
+    <string name="settings_biometric_title">الفتح بالبصمة</string>
+    <string name="settings_biometric_desc">نفّذ إيماءة التفعيل وحقل المحوِّل فارغ للتحقق بالبصمة.</string>
+    <string name="settings_biometric_enabled_toast">تم تفعيل الفتح بالبصمة</string>
+    <string name="settings_biometric_disabled_toast">تم إيقاف الفتح بالبصمة</string>
+    <string name="settings_biometric_failed_toast">تم إلغاء إعداد البصمة أو أنها غير متوفرة</string>
+
+    <string name="settings_trigger_title">قاعدة التفعيل</string>
+    <string name="settings_icon_title">أيقونة التطبيق</string>
+    <string name="settings_secondary_title">المساحة الثانوية</string>
+    <string name="settings_secondary_desc_configured">مُفعّلة · تغيير الرمز أو مسح المساحة الثانوية.</string>
+    <string name="settings_secondary_desc_unconfigured">غير مُعدّة · إنشاء مساحة ثانوية معزولة.</string>
+
+    <string name="settings_backup_restore_title">النسخ الاحتياطي والاستعادة المشفّرة</string>
+    <string name="settings_backup_restore_desc">تصدير أو استعادة هذه المساحة كأرشيف .mpbak دون اتصال.</string>
+    <string name="settings_storage_summary_title">مساحة التخزين النشطة</string>
+    <string name="settings_storage_summary_value">%1$d ملفات · %2$d ملاحظات · %3$s</string>
+
+    <string name="settings_converter_theme_title">مظهر المحوِّل</string>
+    <string name="settings_language_title">لغة التطبيق</string>
+    <string name="settings_language_system">لغة النظام</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_arabic">العربية</string>
+
+    <!-- Passphrase Rotation Sheet -->
+    <string name="rotate_title">تغيير رمز الدخول</string>
+    <string name="rotate_current_label">الرمز الحالي</string>
+    <string name="rotate_new_label">الرمز الجديد</string>
+    <string name="rotate_confirm_label">تأكيد الرمز الجديد</string>
+    <string name="rotate_action">تحديث الرمز</string>
+    <string name="rotate_working">جارٍ تحديث المفتاح…</string>
+    <string name="rotate_err_wrong_current">الرمز الحالي غير صحيح.</string>
+    <string name="rotate_err_same_as_current">يجب أن يختلف الرمز الجديد عن الرمز الحالي.</string>
+    <string name="rotate_success_toast">تم تحديث رمز الدخول</string>
+
+    <!-- Decoy Management Sheet -->
+    <string name="decoy_manage_title">المساحة الثانوية</string>
+    <string name="decoy_rotate_section">تغيير رمز المساحة الثانوية</string>
+    <string name="decoy_current_label">الرمز الثانوي الحالي</string>
+    <string name="decoy_new_label">الرمز الثانوي الجديد</string>
+    <string name="decoy_confirm_label">تأكيد الرمز الثانوي الجديد</string>
+    <string name="decoy_rotate_action">تحديث الرمز الثانوي</string>
+    <string name="decoy_rotate_success">تم تحديث الرمز الثانوي</string>
+    <string name="decoy_wipe_section">مسح المساحة الثانوية</string>
+    <string name="decoy_wipe_desc">يزيل المساحة الثانوية وفهرسها نهائياً. أدخل رمزها الحالي إن كان معروفاً لتحرير مساحة ملفاتها المشفّرة فوراً.</string>
+    <string name="decoy_wipe_optional_code">الرمز الثانوي (اختياري)</string>
+    <string name="decoy_wipe_action">مسح المساحة الثانوية</string>
+    <string name="decoy_wipe_confirm_title">مسح المساحة الثانوية؟</string>
+    <string name="decoy_wipe_confirm_body">ستصبح جميع مجلدات وملفات وملاحظات المساحة الثانوية غير قابلة للاستعادة نهائياً.</string>
+    <string name="decoy_wipe_done">تم مسح المساحة الثانوية</string>
+
+    <!-- Launcher Icon Switcher -->
+    <string name="icon_switcher_title">أيقونة التطبيق</string>
+    <string name="icon_switcher_subtitle">تبقى أيقونة تشغيل واحدة على الأقل مفعّلة دائماً.</string>
+    <string name="icon_switcher_active_badge">نشطة</string>
+    <string name="icon_switcher_confirm_title">تبديل أيقونة التطبيق؟</string>
+    <string name="icon_switcher_confirm_body">قد يقوم مشغّل الشاشة بإغلاق التطبيق للحظة ويستغرق بضع ثوانٍ لتحديث الأيقونة والاسم.</string>
+    <string name="icon_switcher_done">تم تحديث أيقونة التطبيق</string>
+
+    <!-- Encrypted Backup & Restore Screen -->
+    <string name="backup_screen_title">النسخ الاحتياطي المشفّر</string>
+    <string name="backup_tab_export">تصدير</string>
+    <string name="backup_tab_restore">استعادة</string>
+    <string name="backup_scope_section">نطاق النسخة الاحتياطية</string>
+    <string name="backup_scope_full">المساحة النشطة بالكامل</string>
+    <string name="backup_scope_selected">مجلدات وملاحظات محددة</string>
+    <string name="backup_include_uncategorized">تضمين الملفات غير المصنّفة</string>
+    <string name="backup_include_notes">تضمين الملاحظات المشفّرة</string>
+    <string name="backup_passphrase_section">عبارة مرور النسخة الاحتياطية</string>
+    <string name="backup_passphrase_note">اختر عبارة مرور مخصصة (6 أحرف على الأقل). ستحتاج هذه العبارة تماماً لاستعادة أرشيف .mpbak.</string>
+    <string name="backup_passphrase_label">عبارة مرور النسخة الاحتياطية</string>
+    <string name="backup_passphrase_confirm_label">تأكيد عبارة المرور</string>
+    <string name="backup_strength_label">القوة: %1$s</string>
+    <string name="backup_strength_weak">ضعيفة</string>
+    <string name="backup_strength_fair">متوسطة</string>
+    <string name="backup_strength_strong">قوية</string>
+    <string name="backup_err_min_6">أدخل 6 أحرف على الأقل.</string>
+    <string name="backup_export_action">تصدير أرشيف .mpbak</string>
+    <string name="backup_exporting_title">جارٍ تصدير النسخة الاحتياطية…</string>
+    <string name="backup_exporting_item">جارٍ تصدير العنصر %1$d من %2$d</string>
+    <string name="backup_export_success">تم تصدير %1$d ملفات و%2$d مجلدات و%3$d ملاحظات.</string>
+    <string name="backup_export_failed">فشل تصدير النسخة الاحتياطية: %1$s</string>
+
+    <string name="restore_file_section">ملف الأرشيف (.mpbak)</string>
+    <string name="restore_choose_file">اختيار ملف .mpbak</string>
+    <string name="restore_file_selected">تم اختيار الأرشيف</string>
+    <string name="restore_duplicate_section">التعامل مع التكرارات</string>
+    <string name="restore_policy_skip">تخطّي المكرّر</string>
+    <string name="restore_policy_copies">استيراد كنسخ إضافية</string>
+    <string name="restore_action">استعادة إلى المساحة النشطة</string>
+    <string name="restore_running_title">جارٍ استعادة النسخة الاحتياطية…</string>
+    <string name="restore_running_item">جارٍ استعادة العنصر %1$d من %2$d</string>
+    <string name="restore_summary_text">تمت استعادة %1$d ملفات و%2$d مجلدات و%3$d ملاحظات · تم تخطّي %4$d ملفات و%5$d ملاحظات</string>
+    <string name="restore_err_wrong_passphrase">عبارة مرور النسخة الاحتياطية غير صحيحة أو الأرشيف تالف.</string>
+    <string name="restore_err_invalid_format">أرشيف .mpbak غير صالح أو مبتور.</string>
+    <string name="restore_err_generic">فشلت الاستعادة: %1$s</string>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Zero network permissions and zero runtime storage/media/camera/location permissions.
+         Strip ACCESS_NETWORK_STATE (transitive from Media3) and deprecated USE_FINGERPRINT
+         (transitive from Biometric 1.1) so USE_BIOMETRIC is the only normal permission present. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.USE_FINGERPRINT"
+        tools:node="remove" />
+
+    <application
+        android:name=".MetricPadApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher_metricpad"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_metricpad_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MetricPad"
+        tools:targetApi="33">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.MetricPad"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Per-app locale persistence on Android 8–12 (AndroidX AppCompat standard metadata) -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+        <!-- Default launcher entry: MetricPad -->
+        <activity-alias
+            android:name=".alias.MetricPadAlias"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_metricpad"
+            android:label="@string/app_name_metricpad"
+            android:roundIcon="@mipmap/ic_launcher_metricpad_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Alternate launcher entry: UnitLog -->
+        <activity-alias
+            android:name=".alias.UnitLogAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_unitlog"
+            android:label="@string/app_name_unitlog"
+            android:roundIcon="@mipmap/ic_launcher_unitlog_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- Alternate launcher entry: SimpleTimer -->
+        <activity-alias
+            android:name=".alias.SimpleTimerAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_simpletimer"
+            android:label="@string/app_name_timer"
+            android:roundIcon="@mipmap/ic_launcher_simpletimer_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+    </application>
+
+</manifest>
