@@ -147,7 +147,7 @@ class VaultViewModel(
                 )
             }
         }
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), VaultUiState())
+    }.stateIn(viewModelScope, SharingStarted.Eagerly, VaultUiState())
 
     init {
         viewModelScope.launch {

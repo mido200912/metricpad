@@ -199,7 +199,7 @@ fun VaultSetupScreen(
             OutlinedTextField(
                 value = code,
                 onValueChange = { next ->
-                    code = if (isPin) next.filter { it.isDigit() }.take(16) else next.take(64)
+                    code = if (isPin) normalizeAsciiDigits(next).take(16) else next.take(64)
                     errorMessage = null
                 },
                 label = {
@@ -221,7 +221,7 @@ fun VaultSetupScreen(
             OutlinedTextField(
                 value = confirmCode,
                 onValueChange = { next ->
-                    confirmCode = if (isPin) next.filter { it.isDigit() }.take(16) else next.take(64)
+                    confirmCode = if (isPin) normalizeAsciiDigits(next).take(16) else next.take(64)
                     errorMessage = null
                 },
                 label = {
@@ -329,7 +329,7 @@ fun VaultSetupScreen(
                     val trimmed = code.trim()
                     when {
                         trimmed.length < 4 -> errorMessage = errTooShort
-                        isPin && !trimmed.all { it.isDigit() } -> errorMessage = errDigitsOnly
+                        isPin && !trimmed.all { it in '0'..'9' } -> errorMessage = errDigitsOnly
                         trimmed != confirmCode.trim() -> errorMessage = errMismatch
                         fromUnit.id == toUnit.id -> errorMessage = errSameUnits
                         else -> {
@@ -495,3 +495,18 @@ private fun GestureChip(
         )
     }
 }
+
+/**
+ * Normalizes any Unicode decimal digits (including Arabic-Indic ٠-٩ and Persian ۰-۹) to
+ * ASCII '0'..'9' and strips non-digits so PINs entered on localized keyboards always match
+ * the converter's ASCII numeric keypad.
+ */
+fun normalizeAsciiDigits(raw: String): String = buildString(raw.length) {
+    for (ch in raw) {
+        val digit = Character.digit(ch, 10)
+        if (digit in 0..9) {
+            append(('0'.code + digit).toChar())
+        }
+    }
+}
+

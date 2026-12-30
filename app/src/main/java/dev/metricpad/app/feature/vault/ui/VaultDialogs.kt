@@ -632,7 +632,7 @@ fun SecondarySpaceSetupDialog(
                     OutlinedTextField(
                         value = code,
                         onValueChange = { next ->
-                            code = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                            code = if (isPinMode) normalizeAsciiDigits(next).take(16) else next.take(64)
                             error = null
                         },
                         label = {
@@ -653,7 +653,7 @@ fun SecondarySpaceSetupDialog(
                     OutlinedTextField(
                         value = confirm,
                         onValueChange = { next ->
-                            confirm = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                            confirm = if (isPinMode) normalizeAsciiDigits(next).take(16) else next.take(64)
                             error = null
                         },
                         label = {
@@ -689,7 +689,7 @@ fun SecondarySpaceSetupDialog(
                         val trimmed = code.trim()
                         when {
                             trimmed.length < 4 -> error = errShort
-                            isPinMode && !trimmed.all { it.isDigit() } -> error = errDigits
+                            isPinMode && !trimmed.all { it in '0'..'9' } -> error = errDigits
                             trimmed != confirm.trim() -> error = errMismatch
                             else -> {
                                 isWorking = true

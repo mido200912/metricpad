@@ -151,7 +151,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = createCode,
                     onValueChange = { next ->
-                        createCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        createCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                         errorMsg = null
                     },
                     label = {
@@ -168,7 +168,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = createConfirm,
                     onValueChange = { next ->
-                        createConfirm = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        createConfirm = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                         errorMsg = null
                     },
                     label = {
@@ -239,7 +239,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = curCode,
                     onValueChange = { next ->
-                        curCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        curCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                         errorMsg = null
                     },
                     label = { Text(stringResource(R.string.decoy_current_label)) },
@@ -252,7 +252,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = newCode,
                     onValueChange = { next ->
-                        newCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        newCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                         errorMsg = null
                     },
                     label = { Text(stringResource(R.string.decoy_new_label)) },
@@ -265,7 +265,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = newConfirm,
                     onValueChange = { next ->
-                        newConfirm = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        newConfirm = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                         errorMsg = null
                     },
                     label = { Text(stringResource(R.string.decoy_confirm_label)) },
@@ -337,7 +337,7 @@ fun DecoyManagementSheet(
                 OutlinedTextField(
                     value = wipeCode,
                     onValueChange = { next ->
-                        wipeCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                        wipeCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                     },
                     label = { Text(stringResource(R.string.decoy_wipe_optional_code)) },
                     singleLine = true,

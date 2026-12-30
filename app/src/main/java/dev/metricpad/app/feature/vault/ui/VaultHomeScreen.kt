@@ -236,9 +236,12 @@ fun VaultHomeScreen(
         }
     }
 
-    // Navigate back to converter cleanly if session becomes locked externally.
+    // Navigate back to converter only if an unlocked session transitions back to locked.
+    var sawUnlocked by remember { mutableStateOf(state.isUnlocked) }
     LaunchedEffect(state.isUnlocked) {
-        if (!state.isUnlocked) {
+        if (state.isUnlocked) {
+            sawUnlocked = true
+        } else if (sawUnlocked) {
             onLockedReturnToCover()
         }
     }

@@ -122,7 +122,7 @@ fun ChangePassphraseSheet(
             OutlinedTextField(
                 value = currentCode,
                 onValueChange = { next ->
-                    currentCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                    currentCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                     errorMsg = null
                 },
                 label = { Text(stringResource(R.string.rotate_current_label)) },
@@ -135,7 +135,7 @@ fun ChangePassphraseSheet(
             OutlinedTextField(
                 value = newCode,
                 onValueChange = { next ->
-                    newCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                    newCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                     errorMsg = null
                 },
                 label = { Text(stringResource(R.string.rotate_new_label)) },
@@ -148,7 +148,7 @@ fun ChangePassphraseSheet(
             OutlinedTextField(
                 value = confirmCode,
                 onValueChange = { next ->
-                    confirmCode = if (isPinMode) next.filter { it.isDigit() }.take(16) else next.take(64)
+                    confirmCode = if (isPinMode) dev.metricpad.app.feature.vault.ui.normalizeAsciiDigits(next).take(16) else next.take(64)
                     errorMsg = null
                 },
                 label = { Text(stringResource(R.string.rotate_confirm_label)) },
@@ -171,7 +171,7 @@ fun ChangePassphraseSheet(
                     val conf = confirmCode.trim()
                     when {
                         cur.length < 4 || fresh.length < 4 -> errorMsg = errShort
-                        isPinMode && (!cur.all { it.isDigit() } || !fresh.all { it.isDigit() }) -> errorMsg = errDigits
+                        isPinMode && (!cur.all { it in '0'..'9' } || !fresh.all { it in '0'..'9' }) -> errorMsg = errDigits
                         fresh != conf -> errorMsg = errMismatch
                         cur == fresh -> errorMsg = errSame
                         else -> {

@@ -82,6 +82,8 @@ fun VaultShellScreen(
     onExternalPickerReturned: () -> Unit,
     onLockedReturnToCover: () -> Unit
 ) {
+    val sessionState by sessionManager.sessionState.collectAsStateWithLifecycle()
+    val isSessionUnlocked = sessionState is dev.metricpad.app.core.storage.VaultSessionState.Unlocked
     val vaultState by vaultViewModel.uiState.collectAsStateWithLifecycle()
     val notesState by notesViewModel.uiState.collectAsStateWithLifecycle()
     val colors = LocalMetricPadColors.current
@@ -122,8 +124,10 @@ fun VaultShellScreen(
     }
 
     // Tear down overlays and return immediately to disguise when vault locks.
-    LaunchedEffect(vaultState.isUnlocked) {
-        if (!vaultState.isUnlocked) {
+    // Driven directly by sessionManager.sessionState (synchronous truth) to prevent any initial
+    // stateIn placeholder from falsely re-locking on first composition after unlock.
+    LaunchedEffect(isSessionUnlocked) {
+        if (!isSessionUnlocked) {
             activeOverlay = null
             viewerInfoItem = null
             viewerMoveItemId = null
@@ -132,7 +136,7 @@ fun VaultShellScreen(
         }
     }
 
-    if (!vaultState.isUnlocked) {
+    if (!isSessionUnlocked) {
         return
     }
 

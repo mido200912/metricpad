@@ -115,7 +115,7 @@ class SettingsViewModel(
             activeIconAlias = alias,
             isStrongBiometricAvailable = BiometricKeyManager.isStrongBiometricAvailable(appContext)
         )
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), SettingsUiState())
+    }.stateIn(viewModelScope, SharingStarted.Eagerly, SettingsUiState())
 
     init {
         viewModelScope.launch {

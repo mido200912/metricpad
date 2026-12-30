@@ -305,6 +305,7 @@ class MainActivity : AppCompatActivity() {
                             sessionManager = appContainer.sessionManager,
                             triggerPrefsRepo = appContainer.triggerPrefsRepo,
                             onSetupComplete = {
+                                converterVmRef?.onClear()
                                 navController.popBackStack(ROUTE_CONVERTER, inclusive = false)
                             },
                             onCancel = {

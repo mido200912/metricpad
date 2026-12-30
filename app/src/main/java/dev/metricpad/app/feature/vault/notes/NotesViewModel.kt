@@ -66,7 +66,7 @@ class NotesViewModel(
                 )
             }
         }
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), NotesUiState())
+    }.stateIn(viewModelScope, SharingStarted.Eagerly, NotesUiState())
 
     init {
         viewModelScope.launch {
